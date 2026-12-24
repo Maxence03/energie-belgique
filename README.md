@@ -19,3 +19,6 @@ Site statique gratuit GitHub Pages. Le mix est récupéré depuis Elia dans le n
 - Le chargement direct d'Elia nécessite que l'API autorise CORS ; si elle le refuse, prévoir une récupération via Actions.
 - Vérifier les formules exactes et frais sur la fiche tarifaire de chaque fournisseur.
 - Aucune donnée synthétique n'est utilisée pour représenter des prix réels : tant que le workflow n'a pas tourné, les prix sont absents.
+## liens utiles
+
+données du réseau Elia 'https://www.elia.be/donnees-de-reseau'
